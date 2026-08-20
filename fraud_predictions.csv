@@ -1,0 +1,2 @@
+customer_id,prediction,probability,risk_level
+CUST0002,FRAUD,1.0,HIGH

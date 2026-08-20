@@ -1,0 +1,201 @@
+customer_id,name,dob,address,duplication_flag,fraud_label,predicted_label,fraud_probability,risk_level
+CUST0001,Samuel Sheth,1994-03-21,"H.No. 501, Bakshi, Bhilwara-319311",0,0,0,0.0,LOW
+CUST0002,Netra Chaudhari,1964-12-11,"H.No. 80, D’Alia Nagar, Thanjavur 119027",0,0,0,0.0,LOW
+CUST0003,Hardik Lala,1986-10-05,"80, Bobal, Ahmedabad-866203",0,0,0,0.0,LOW
+CUST0004,Yasti Bawa,1992-02-27,"667, Kibe, Rohtak 764663",0,0,0,0.0,LOW
+CUST0005,Krisha Divan,1959-02-03,"H.No. 446, Bedi Circle, Belgaum-629389",0,0,0,0.0,LOW
+CUST0006,Maanav Bala,1993-12-31,"H.No. 17, Vyas Street, Ballia 785807",0,0,0,0.0,LOW
+CUST0007,Leena Agarwal,1959-02-24,"88/824, Tak Zila, Solapur-070759",1,1,1,1.0,HIGH
+CUST0008,Niharika Vaidya,2005-07-04,"48/31, Dasgupta Road, Aurangabad 321190",0,0,0,0.0,LOW
+CUST0009,Naksh Gandhi,1979-07-21,"H.No. 61, Srinivas Circle, Pali 867406",0,0,0,0.0,LOW
+CUST0010,Oeshi Mital,1975-12-24,"01, Halder Circle, Pudukkottai 741245",1,1,1,1.0,HIGH
+CUST0011,Vrinda Murty,1989-10-15,"H.No. 39, Jaggi Road, Faridabad-469086",0,0,0,0.0,LOW
+CUST0012,Yamini Krishnamurthy,1968-04-29,"H.No. 860, Barad, Miryalaguda-681882",0,0,0,0.0,LOW
+CUST0013,Jonathan Khanna,1991-09-28,"45, Memon Nagar, Madurai 578393",0,0,0,0.0,LOW
+CUST0014,Aadi Wali,1993-05-30,"H.No. 93, Minhas Circle, Deoghar 981568",0,0,0,0.0,LOW
+CUST0015,Krish Agrawal,1964-11-17,"15/05, Hayer Ganj, Shahjahanpur 800235",0,0,0,0.0,LOW
+CUST0016,Jackson Nigam,1977-03-26,"39/62, Madan Nagar, Bidhannagar 700258",0,0,0,0.0,LOW
+CUST0017,Liam Deshpande,1958-09-10,"H.No. 652, Yadav Nagar, Siliguri 598354",1,1,1,1.0,HIGH
+CUST0018,Frederick Sridhar,2007-06-06,"51, Vig Nagar, Satna-510692",0,0,0,0.0,LOW
+CUST0019,Onkar Chanda,1967-04-03,"55, Walia Nagar, Muzaffarpur-635012",0,0,0,0.0,LOW
+CUST0020,Gavin Dani,1999-04-11,"19/81, Sami Road, Karawal Nagar 506606",0,0,0,0.0,LOW
+CUST0021,Noah Narayanan,2002-12-08,"88/824, Tak Zila, Solapur-070759",1,1,1,1.0,HIGH
+CUST0022,Hritik Munshi,1961-08-24,"01, Halder Circle, Pudukkottai 741245",1,1,1,1.0,HIGH
+CUST0023,Nathan Shanker,1974-02-21,"724, Naik Nagar, Thanjavur 754999",0,0,0,0.0,LOW
+CUST0024,Mohini Kaul,1988-11-19,"53/59, Mallick Marg, Cuttack-384844",0,0,0,0.0,LOW
+CUST0025,Samar Bera,1974-10-14,"98/67, Sha Nagar, Pali 072400",0,0,0,0.0,LOW
+CUST0026,Nihal Bhalla,1987-08-20,"H.No. 74, Pant Nagar, Gandhinagar 262421",0,0,0,0.0,LOW
+CUST0027,Abhiram Viswanathan,1983-01-17,"348, Mahal Street, Bikaner 515495",1,1,1,1.0,HIGH
+CUST0028,Netra Dora,1959-10-11,"79/313, Devi Road, Nagaon 819399",0,0,0,0.0,LOW
+CUST0029,Upadhriti Sama,1973-12-27,"H.No. 652, Yadav Nagar, Siliguri 598354",1,1,1,1.0,HIGH
+CUST0030,Ekaja Dugar,2004-09-28,"79, Rai Ganj, Maheshtala 550700",0,0,0,0.0,LOW
+CUST0031,Jatin Jayaraman,1995-01-06,"46/23, Chokshi Nagar, Bhalswa Jahangir Pur 784770",0,0,0,0.0,LOW
+CUST0032,Jalsa Rai,1956-02-20,"37, Loyal Nagar, Kalyan-Dombivli 682042",0,0,0,0.0,LOW
+CUST0033,Ekiya Natarajan,1990-11-28,"01, Halder Circle, Pudukkottai 741245",1,1,1,1.0,HIGH
+CUST0034,Zayan Mander,1991-07-08,"858, Rama Street, Lucknow 866585",0,0,0,0.0,LOW
+CUST0035,Charita Narayanan,2005-01-04,"66/81, Venkataraman Ganj, Anand 921781",0,0,0,0.0,LOW
+CUST0036,Aayush Ravi,2006-12-21,"H.No. 85, Gaba, Deoghar 861239",0,0,0,0.0,LOW
+CUST0037,Nicholas Jhaveri,2004-03-31,"32, Swaminathan Ganj, Thrissur-501296",0,0,0,0.0,LOW
+CUST0038,Yochana Kapoor,1958-03-21,"793, Dewan Zila, Jammu 124381",0,0,0,0.0,LOW
+CUST0039,Sarthak Shan,1994-03-30,"741, Chana Circle, Raiganj 047936",0,0,0,0.0,LOW
+CUST0040,Tanay Menon,1995-08-25,"H.No. 12, Kota Road, Shahjahanpur 424986",0,0,0,0.0,LOW
+CUST0041,Gautami Misra,1992-01-29,"H.No. 652, Yadav Nagar, Siliguri 598354",1,1,1,1.0,HIGH
+CUST0042,Krisha Viswanathan,1967-02-07,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0043,Omaja Kumer,1989-03-20,"88, Badami Chowk, Kota-912439",0,0,0,0.0,LOW
+CUST0044,Hitesh Bandi,1993-12-21,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0045,Chandresh Deshpande,2004-07-02,"20/528, Shetty Street, Bhimavaram-411417",0,0,0,0.0,LOW
+CUST0046,Frado Bains,1986-06-17,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0047,Radhika Sethi,1993-03-03,"01, Halder Circle, Pudukkottai 741245",1,1,1,1.0,HIGH
+CUST0048,Oscar Rege,1984-12-24,"02, Contractor Chowk, Moradabad 996280",0,0,0,0.0,LOW
+CUST0049,Reyansh Bora,1976-11-27,"525, Ganguly Chowk, Jamnagar-153299",0,0,0,0.0,LOW
+CUST0050,Radha Bhavsar,1968-03-11,"H.No. 95, Narang Ganj, Begusarai 805668",0,0,0,0.0,LOW
+CUST0051,Raksha Srinivasan,2001-07-24,"683, Nagarajan Nagar, Aligarh 394354",0,0,0,0.0,LOW
+CUST0052,Pratyush Sood,1957-07-22,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0053,Turvi Sibal,1972-06-22,"982, Memon Nagar, Rohtak-347251",0,0,0,0.0,LOW
+CUST0054,Jai Mody,1958-11-01,"29, Vora Chowk, Kolhapur 548898",0,0,0,0.0,LOW
+CUST0055,Krishna Trivedi,1974-04-02,"H.No. 060, Bal Road, Mathura-314569",0,0,0,0.0,LOW
+CUST0056,Kai Gola,2001-01-12,"64/38, Ahluwalia Circle, Kochi-795059",0,0,0,0.0,LOW
+CUST0057,Nilima Bhat,1997-04-07,"43/298, Lata Ganj, Aurangabad-674494",0,0,0,0.0,LOW
+CUST0058,Zinal Madan,2004-05-25,"415, Nayak Chowk, Amaravati-936327",0,0,0,0.0,LOW
+CUST0059,Azad Sibal,1964-02-29,"H.No. 810, Memon Street, Bangalore-602578",0,0,0,0.0,LOW
+CUST0060,Manthan Bedi,1991-04-03,"H.No. 573, Srinivasan Chowk, Saharanpur 037847",0,0,0,0.0,LOW
+CUST0061,Ayushman Wali,1960-04-24,"H.No. 86, Deep Marg, Hindupur 006964",0,0,0,0.0,LOW
+CUST0062,Ekani Dhar,1957-01-26,"H.No. 652, Yadav Nagar, Siliguri 598354",1,1,1,1.0,HIGH
+CUST0063,Anthony Chahal,1962-01-08,"H.No. 19, Khare Path, Chinsurah-673783",0,0,0,0.0,LOW
+CUST0064,Ekaraj Khare,1969-07-18,"88/824, Tak Zila, Solapur-070759",1,1,1,1.0,HIGH
+CUST0065,Qasim Manne,1955-03-08,"H.No. 848, Bassi Chowk, Nadiad 999297",0,0,0,0.0,LOW
+CUST0066,Wazir Bala,1992-02-23,"77, Sinha Marg, Bidhannagar-490441",0,0,0,0.0,LOW
+CUST0067,Jonathan Agarwal,1957-10-26,"165, Khosla Chowk, Ludhiana 945528",0,0,0,0.0,LOW
+CUST0068,Zayan Shetty,1980-06-12,"75/89, Chaudhary Path, Jhansi 624165",0,0,0,0.0,LOW
+CUST0069,Harrison Padmanabhan,1961-02-22,"713, Nigam Road, Tumkur-777965",0,0,0,0.0,LOW
+CUST0070,Veda Rama,1956-10-13,"01, Halder Circle, Pudukkottai 741245",1,1,1,1.0,HIGH
+CUST0071,Netra Grover,1986-05-01,"93, Chander Ganj, Uluberia-349765",0,0,0,0.0,LOW
+CUST0072,Anay Bawa,1961-04-08,"22/093, Mann Circle, Ujjain 534750",0,0,0,0.0,LOW
+CUST0073,Darika Chatterjee,1977-01-15,"H.No. 652, Yadav Nagar, Siliguri 598354",1,1,1,1.0,HIGH
+CUST0074,Rachita Dar,1977-10-16,"H.No. 632, Chaudhary Chowk, Srinagar 823616",0,0,0,0.0,LOW
+CUST0075,Urvi Bala,1965-03-08,"H.No. 726, Oza Circle, Tadipatri 509808",0,0,0,0.0,LOW
+CUST0076,Eiravati Chakrabarti,1996-09-16,"H.No. 444, Sood Chowk, Gwalior-466897",0,0,0,0.0,LOW
+CUST0077,Vanya Uppal,2006-10-25,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0078,Daksh Jhaveri,1999-07-07,"80/550, Comar, Durg 586412",0,0,0,0.0,LOW
+CUST0079,Yash Kalita,1961-06-05,"27/38, Goda Circle, Maheshtala 147415",0,0,0,0.0,LOW
+CUST0080,Yuvraj De,1963-01-15,"H.No. 652, Yadav Nagar, Siliguri 598354",1,1,1,1.0,HIGH
+CUST0081,Idika Rout,1984-09-09,"H.No. 68, Batta Marg, Bharatpur-384363",0,0,0,0.0,LOW
+CUST0082,Ekalinga Bhalla,1991-01-01,"36, Ratti Ganj, Firozabad 545211",0,0,0,0.0,LOW
+CUST0083,Laksh Singhal,2006-08-03,"01, Halder Circle, Pudukkottai 741245",1,1,1,1.0,HIGH
+CUST0084,Hemangini Krishnamurthy,1991-03-19,"88/824, Tak Zila, Solapur-070759",1,1,1,1.0,HIGH
+CUST0085,Viraj Rana,1973-09-11,"H.No. 652, Yadav Nagar, Siliguri 598354",1,1,1,1.0,HIGH
+CUST0086,Isha Srivastava,1981-02-23,"01, Halder Circle, Pudukkottai 741245",1,1,1,1.0,HIGH
+CUST0087,Amrita Manne,1963-10-11,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0088,Pushti Patel,1969-11-06,"H.No. 089, Mani, Akola 695622",0,0,0,0.0,LOW
+CUST0089,Yatin Seth,1980-05-11,"91/577, Ahluwalia Zila, Bhavnagar-441708",0,0,0,0.0,LOW
+CUST0090,Chandresh Bhatt,1962-03-03,"348, Mahal Street, Bikaner 515495",1,1,1,1.0,HIGH
+CUST0091,Nakul Goswami,1992-06-07,"01, Halder Circle, Pudukkottai 741245",1,1,1,1.0,HIGH
+CUST0092,Gabriel Datta,1972-12-16,"63, Nadkarni Chowk, Suryapet-375895",0,0,0,0.0,LOW
+CUST0093,Pranav Palan,1960-10-15,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0094,Tejas Subramaniam,1983-02-28,"70/01, Narayan Nagar, Tiruvottiyur 606072",0,0,0,0.0,LOW
+CUST0095,Dakshesh Chauhan,1990-04-09,"568, Ghosh Circle, Karawal Nagar-328332",0,0,0,0.0,LOW
+CUST0096,Warinder Khalsa,1977-09-19,"88/824, Tak Zila, Solapur-070759",1,1,1,1.0,HIGH
+CUST0097,Dayita Madan,1976-08-01,"93/87, Sahota Ganj, Ramagundam-440420",0,0,0,0.0,LOW
+CUST0098,Pranav Dani,2006-12-10,"49/967, Balasubramanian Path, Udaipur 209236",0,0,0,0.0,LOW
+CUST0099,Yatan Sur,1991-12-02,"121, Kadakia Street, Kamarhati 110607",0,0,0,0.0,LOW
+CUST0100,Fariq Bora,1960-01-16,"H.No. 83, Narain Path, Hospet 805150",0,0,0,0.0,LOW
+CUST0101,Jagat Gulati,1956-09-21,"78/88, Goda Marg, Danapur 442119",0,0,0,0.0,LOW
+CUST0102,Osha Manda,1961-02-18,"H.No. 652, Yadav Nagar, Siliguri 598354",1,1,1,1.0,HIGH
+CUST0103,Jeremiah Bose,2007-04-11,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0104,Anvi Karan,2002-05-06,"88/824, Tak Zila, Solapur-070759",1,1,1,1.0,HIGH
+CUST0105,Jhalak Chada,1998-04-11,"H.No. 652, Yadav Nagar, Siliguri 598354",1,1,1,1.0,HIGH
+CUST0106,Samar Golla,1999-07-13,"996, Sarraf Chowk, Jorhat 984925",0,0,0,0.0,LOW
+CUST0107,Ekani Raval,1958-11-02,"94/02, Dubey, Thane 647348",0,0,0,0.0,LOW
+CUST0108,Anya Keer,1960-01-24,"H.No. 652, Yadav Nagar, Siliguri 598354",1,1,1,1.0,HIGH
+CUST0109,Shaurya Sodhi,1968-09-04,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0110,Gauri Bhat,1968-05-29,"42, Pingle Road, Avadi-452196",0,0,0,0.0,LOW
+CUST0111,Forum Buch,1993-11-09,"779, Sangha Circle, Morbi-260921",0,0,0,0.0,LOW
+CUST0112,Aarush Chawla,1977-12-28,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0113,Garima Bassi,1992-04-22,"58/95, Wable Nagar, Bihar Sharif-995008",0,0,0,0.0,LOW
+CUST0114,Vihaan Bedi,1979-09-06,"34/65, Goda Chowk, Jamshedpur-076862",0,0,0,0.0,LOW
+CUST0115,Jai Sarin,1997-11-05,"63/681, Tata Circle, Gurgaon 623780",0,0,0,0.0,LOW
+CUST0116,Ishita Contractor,1959-12-02,"41/790, Wagle Nagar, Korba 865870",0,0,0,0.0,LOW
+CUST0117,Ati Deol,2005-06-18,"07/32, Shere, Nagpur 611199",0,0,0,0.0,LOW
+CUST0118,Shravya Raja,1993-11-14,"55/27, Shenoy Ganj, Saharsa-217190",0,0,0,0.0,LOW
+CUST0119,Zehaan Chand,1971-12-25,"266, Vig Ganj, Bhimavaram 488904",0,0,0,0.0,LOW
+CUST0120,Theodore Tailor,1998-09-25,"H.No. 84, Kurian Path, Mysore-333236",0,0,0,0.0,LOW
+CUST0121,Peter Raja,1957-09-08,"49/99, Pingle Circle, Guwahati 223206",0,0,0,0.0,LOW
+CUST0122,Neelima Agarwal,1977-04-22,"H.No. 172, Bhagat Road, Coimbatore 278385",0,0,0,0.0,LOW
+CUST0123,Parth Sarma,1978-11-13,"10, Lal Chowk, Gwalior 432961",0,0,0,0.0,LOW
+CUST0124,Maya Ghosh,2005-09-21,"88/824, Tak Zila, Solapur-070759",1,1,1,1.0,HIGH
+CUST0125,Amruta Tank,1998-01-15,"09, Balan Chowk, Raebareli-380649",0,0,0,0.0,LOW
+CUST0126,Keya Apte,1958-05-15,"H.No. 652, Yadav Nagar, Siliguri 598354",1,1,1,1.0,HIGH
+CUST0127,Vihaan Bhalla,2003-12-24,"H.No. 761, Prabhakar Zila, Indore 100953",0,0,0,0.0,LOW
+CUST0128,Akshay Basak,1998-12-09,"36/80, Patla Ganj, Aizawl 300607",0,0,0,0.0,LOW
+CUST0129,Rayaan Shankar,2007-02-21,"70/122, Din, Anantapuram 408267",0,0,0,0.0,LOW
+CUST0130,Jalsa Kibe,1992-05-19,"29/639, Saxena Street, Raichur 393741",0,0,0,0.0,LOW
+CUST0131,Nirja Kapadia,2001-11-22,"H.No. 28, Bhardwaj Nagar, Patiala-957562",0,0,0,0.0,LOW
+CUST0132,Waida Mani,1970-06-11,"H.No. 652, Yadav Nagar, Siliguri 598354",1,1,1,1.0,HIGH
+CUST0133,Indrajit Brahmbhatt,1986-01-03,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0134,Pooja Tandon,1961-02-03,"H.No. 949, Karnik Zila, Vellore 863466",0,0,0,0.0,LOW
+CUST0135,Lipika Bail,1985-05-05,"H.No. 653, Sheth, Bettiah-396747",0,0,0,0.0,LOW
+CUST0136,Hamsini Raj,1982-09-16,"27/710, Prabhu Nagar, Vadodara 536251",0,0,0,0.0,LOW
+CUST0137,Devansh Parsa,1985-03-23,"898, Krishnamurthy Ganj, Bihar Sharif 623404",0,0,0,0.0,LOW
+CUST0138,Rajata Krishna,1999-01-14,"01, Halder Circle, Pudukkottai 741245",1,1,1,1.0,HIGH
+CUST0139,Wahab Sami,1963-09-23,"01, Halder Circle, Pudukkottai 741245",1,1,1,1.0,HIGH
+CUST0140,Chandresh Joshi,1968-05-27,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0141,Om Nigam,1979-11-29,"51, Sodhi Chowk, Machilipatnam 171805",0,0,0,0.0,LOW
+CUST0142,Triya Balan,1978-02-27,"67/743, Dixit Path, Raichur-506028",0,0,0,0.0,LOW
+CUST0143,Vasudha Srinivasan,1964-01-01,"08, Sidhu Nagar, Thoothukudi-555140",0,0,0,0.0,LOW
+CUST0144,Abeer Ramanathan,1965-03-18,"H.No. 184, Borra Marg, Chennai 631398",0,0,0,0.0,LOW
+CUST0145,Joshua Agate,1961-05-15,"H.No. 44, Naik Marg, Bardhaman 548226",0,0,0,0.0,LOW
+CUST0146,Vasatika Sabharwal,1996-07-05,"H.No. 48, Chopra Street, Ludhiana 780421",0,0,0,0.0,LOW
+CUST0147,Raghav Bajaj,1957-11-30,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0148,Xavier Lad,1986-08-23,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0149,Pratyush Pall,1993-12-15,"88/824, Tak Zila, Solapur-070759",1,1,1,1.0,HIGH
+CUST0150,Wakeeta Mohanty,1961-12-30,"761, Dave Road, Bally-984399",0,0,0,0.0,LOW
+CUST0151,Chavvi Bassi,1970-08-03,"41/53, Dutt Road, Fatehpur-622684",0,0,0,0.0,LOW
+CUST0152,Eshana Salvi,2003-12-28,"H.No. 81, Ratta, Thane-255492",0,0,0,0.0,LOW
+CUST0153,Fiyaz Doctor,1968-09-30,"32/75, Dara Zila, Udupi 290145",0,0,0,0.0,LOW
+CUST0154,Adweta Bora,1995-12-21,"01, Halder Circle, Pudukkottai 741245",1,1,1,1.0,HIGH
+CUST0155,Anya Ray,1974-05-04,"813, Boase Circle, Baranagar-753914",0,0,0,0.0,LOW
+CUST0156,Nathaniel Borde,2003-06-09,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0157,Bhavna Sarna,1995-02-09,"H.No. 57, Thaker Zila, Aizawl 936682",0,0,0,0.0,LOW
+CUST0158,Veer Pandya,1956-02-06,"67, Parmar, Jalgaon-658542",0,0,0,0.0,LOW
+CUST0159,Kevin Prakash,1999-05-07,"H.No. 142, Aurora Ganj, Guwahati 581748",0,0,0,0.0,LOW
+CUST0160,Yashodhara Toor,1964-12-12,"906, Naidu Ganj, Junagadh-096835",0,0,0,0.0,LOW
+CUST0161,Rajeshri Ramanathan,2001-03-23,"93, Khare Road, Bongaigaon-392815",0,0,0,0.0,LOW
+CUST0162,Hritik Boase,2000-03-30,"H.No. 714, Mani Path, Shimla-127283",0,0,0,0.0,LOW
+CUST0163,Warda Doctor,1994-02-01,"53/13, Ahuja, Muzaffarnagar-021830",0,0,0,0.0,LOW
+CUST0164,Edhitha Srivastava,1964-11-26,"42, Sagar Zila, Tirunelveli 295574",0,0,0,0.0,LOW
+CUST0165,Falan Garg,1973-08-24,"15, Ghose Path, Bhind-329395",0,0,0,0.0,LOW
+CUST0166,Bhavika Thaker,1961-11-13,"H.No. 371, Patla Street, Rampur 959352",0,0,0,0.0,LOW
+CUST0167,Barkha Bajaj,2006-04-16,"348, Mahal Street, Bikaner 515495",1,1,1,1.0,HIGH
+CUST0168,Advaith Khurana,1972-03-26,"35, Mohanty Nagar, Mira-Bhayandar 650443",0,0,0,0.0,LOW
+CUST0169,Chandran Rao,1971-06-24,"863, Mallick Road, Tiruchirappalli 388461",1,1,1,1.0,HIGH
+CUST0170,Manan Kibe,1986-11-30,"09, Sarkar Zila, Rourkela-925325",0,0,0,0.0,LOW
+CUST0171,Nathaniel Mangal,2002-03-14,"49/337, Pai Road, Karaikudi-508329",0,0,0,0.0,LOW
+CUST0172,Unnati Gupta,2003-03-09,"31/743, Narang Nagar, Naihati 065479",0,0,0,0.0,LOW
+CUST0173,Nathan Swamy,1980-11-29,"H.No. 303, Dara, Tinsukia-599692",0,0,0,0.0,LOW
+CUST0174,Charvi Kaul,1990-06-21,"57/46, Kala Circle, Karimnagar-196094",0,0,0,0.0,LOW
+CUST0175,Urvi Sheth,1978-05-12,"348, Mahal Street, Bikaner 515495",1,1,1,1.0,HIGH
+CUST0176,Wazir Bir,1982-03-26,"348, Mahal Street, Bikaner 515495",1,1,1,1.0,HIGH
+CUST0177,Chaitanya Lall,1999-02-10,"H.No. 652, Yadav Nagar, Siliguri 598354",1,1,1,1.0,HIGH
+CUST0178,Aayush Edwin,1984-02-15,"30/577, Sarna Chowk, Dewas-203713",0,0,0,0.0,LOW
+CUST0179,Niharika Mukherjee,1978-07-28,"61/670, Ramachandran Path, Ahmedabad 314836",0,0,0,0.0,LOW
+CUST0180,Radha Parekh,1978-01-20,"90/78, Sarkar Circle, Dewas 830273",0,0,0,0.0,LOW
+CUST0181,Wyatt Maharaj,1971-05-19,"16, Mukhopadhyay Circle, Nandyal-008055",0,0,0,0.0,LOW
+CUST0182,Aarini Rattan,1956-05-27,"88/824, Tak Zila, Solapur-070759",1,1,1,1.0,HIGH
+CUST0183,Sneha Pant,1964-12-24,"17, Din Circle, Mumbai-201147",0,0,0,0.0,LOW
+CUST0184,Bhavna Khare,1974-06-24,"H.No. 73, Kothari Ganj, Khammam 002310",0,0,0,0.0,LOW
+CUST0185,Gagan Dara,2002-04-24,"34/65, Krishna Marg, Gulbarga 903087",0,0,0,0.0,LOW
+CUST0186,Mugdha Setty,1986-06-11,"98, Bala Nagar, Guna-568816",0,0,0,0.0,LOW
+CUST0187,Keya Badal,1957-10-07,"460, Nair Nagar, Avadi 554086",0,0,0,0.0,LOW
+CUST0188,Damyanti Kibe,1960-09-05,"81, Dora Zila, Proddatur-061510",0,0,0,0.0,LOW
+CUST0189,Brijesh Shetty,1974-01-27,"852, Chadha Zila, Panvel 288391",0,0,0,0.0,LOW
+CUST0190,Anjali Zacharia,1978-11-25,"H.No. 905, Mannan Zila, Saharsa 982848",0,0,0,0.0,LOW
+CUST0191,Janani Sarin,1997-05-22,"H.No. 756, Kohli Chowk, Vijayawada-775508",0,0,0,0.0,LOW
+CUST0192,Nicholas Menon,1973-09-05,"H.No. 45, Raman Street, Sambalpur-359737",0,0,0,0.0,LOW
+CUST0193,Siddharth Kuruvilla,1967-10-11,"33/96, Chada, Mau 863999",0,0,0,0.0,LOW
+CUST0194,Neelima Minhas,1987-02-18,"52, Pau Path, Gopalpur 207974",0,0,0,0.0,LOW
+CUST0195,Yauvani Jaggi,1998-02-15,"53/29, Mody Circle, Kolhapur-054033",0,0,0,0.0,LOW
+CUST0196,Harinakshi Prasad,1992-04-12,"H.No. 166, Tandon Nagar, Allahabad 096034",0,0,0,0.0,LOW
+CUST0197,Bhavani Sabharwal,2007-12-31,"26, Bhandari Street, Mahbubnagar 700471",0,0,0,0.0,LOW
+CUST0198,Rajata Narasimhan,1965-10-30,"79/077, Rajagopal Path, Mango-831672",0,0,0,0.0,LOW
+CUST0199,Karan Doctor,2007-12-13,"211, Bhat Marg, Medininagar 654668",0,0,0,0.0,LOW
+CUST0200,Lekha Bose,1974-05-14,"88/824, Tak Zila, Solapur-070759",1,1,1,1.0,HIGH
